@@ -16,17 +16,17 @@
   },
   "dependencies": {
     "@capacitor/android": "^8.5.3",
-    "@capacitor/core": "latest",
+    "@capacitor/core": "^8.5.3",
     "@capacitor/ios": "^8.5.3",
     "@capacitor/preferences": "^8.0.1",
-    "@capacitor/splash-screen": "latest",
+    "@capacitor/splash-screen": "^8.0.1",
     "@transistorsoft/capacitor-background-fetch": "^8.0.0",
     "@transistorsoft/capacitor-background-geolocation": "file:../..",
     "react": "^18.3.1",
     "react-dom": "^18.3.1"
   },
   "devDependencies": {
-    "@capacitor/cli": "latest",
+    "@capacitor/cli": "^8.5.3",
     "@types/react": "^18.3.1",
     "@types/react-dom": "^18.3.1",
     "@vitejs/plugin-react": "^4.3.1",
