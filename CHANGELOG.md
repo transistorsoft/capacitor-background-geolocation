@@ -1,6 +1,6 @@
 # CHANGELOG
 
-## Unreleased
+## 9.9.0 &mdash; 2026-12-08
 
 * [Added] Capacitor 9 support. The plugin accepts Capacitor 8 or 9 (`@capacitor/core` `^8.0.0 || ^9.0.0`), so `npm install` in a Capacitor 9 app no longer needs `--legacy-peer-deps`. With Swift Package Manager on Capacitor 9, the first `npx cap sync` after an install warns that this plugin "is built for Capacitor 8, it might cause issues". The warning is expected: the plugin's `Package.swift` names Capacitor 8's Swift package so that Capacitor 8 apps keep building, and Capacitor 9's CLI points it at Capacitor 9 when it syncs (#415) (WO-222)
 * [Changed][Android] The plugin's `build.gradle` no longer uses what Gradle 10 removes (reading the root project's properties through `project.hasProperty()`, and `prop value` assignments), so Gradle prints no deprecation warnings for it, on Capacitor 8 or 9 (WO-222)
