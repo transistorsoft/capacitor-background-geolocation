@@ -400,6 +400,9 @@ public class BackgroundGeolocationModule: CAPPlugin, CAPBridgedPlugin {
         if let maximumAge = options["maximumAge"] as? Int {
             request.maximumAge = maximumAge
         }
+        if let allowStale = options["allowStale"] as? Bool {
+            request.allowStale = allowStale
+        }
         if let persist = options["persist"] as? Bool {
             request.persist = persist
         }
