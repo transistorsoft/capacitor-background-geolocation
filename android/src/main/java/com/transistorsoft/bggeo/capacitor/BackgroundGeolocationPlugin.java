@@ -433,6 +433,9 @@ public class BackgroundGeolocationPlugin extends Plugin {
             if (options.has("maximumAge")) {
                 builder.setMaximumAge(options.getLong("maximumAge"));
             }
+            if (options.has("allowStale")) {
+                builder.setAllowStale(options.getBoolean("allowStale"));
+            }
             if (options.has("desiredAccuracy")) {
                 builder.setDesiredAccuracy(options.getInt("desiredAccuracy"));
             }
